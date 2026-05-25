@@ -1,0 +1,14 @@
+﻿@using Simuloation.Models
+@model Category
+<div>
+
+    <h1 class="text-primary">Add Product</h1>
+    <form asp-controller="Product" asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input asp-for="@Model.Name" type="text" class="form-control" id="Name" placeholder="Add Name...">
+            <span class="text-danger" asp-validation-for="@Model.Name"></span>
+        </div>
+       
+    </form>
+</div>

@@ -1,0 +1,26 @@
+﻿﻿
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">ImageUrl</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            foreach (var item in Model)
+            {
+                <tr>
+                    <th scope="row">@Model.Id</th>
+                    <td>@Model.Name</td>
+                    <td>@Model.Description</td>
+                    <td>@Model.ImageUrl</td>
+                </tr>
+            }
+        }
+
+
+    </tbody>
+</table>
